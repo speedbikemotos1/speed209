@@ -1,0 +1,36 @@
+
+> rest-express@1.0.0 dev
+> cross-env NODE_ENV=development tsx server/index.ts
+
+[1G[0K{
+  severity_local: [32m'NOTICE'[39m,
+  severity: [32m'NOTICE'[39m,
+  code: [32m'42701'[39m,
+  message: [32m'column "dismissed" of relation "user_notifications" already exists, skipping'[39m,
+  file: [32m'tablecmds.c'[39m,
+  line: [32m'7343'[39m,
+  routine: [32m'check_for_column_name_collision'[39m
+}
+{
+  severity_local: [32m'NOTICE'[39m,
+  severity: [32m'NOTICE'[39m,
+  code: [32m'42P07'[39m,
+  message: [32m'relation "product_prices" already exists, skipping'[39m,
+  file: [32m'parse_utilcmd.c'[39m,
+  line: [32m'210'[39m,
+  routine: [32m'transformCreateStmt'[39m
+}
+[migrations] Schema is up to date.
+/home/runner/workspace/server/storage.ts:1031
+    for (const row of lines.rows as any[]) {
+                            ^
+
+
+TypeError: lines.rows is not iterable
+    at DatabaseStorage.importExistingSerials [90m(/home/runner/workspace/[39mserver/storage.ts:1031:29[90m)[39m
+[90m    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)[39m
+    at async registerRoutes [90m(/home/runner/workspace/[39mserver/routes.ts:806:3[90m)[39m
+    at async <anonymous> [90m(/home/runner/workspace/[39mserver/index.ts:68:3[90m)[39m
+
+Node.js v20.20.0
+[1G[0K⠙[1G[0K
